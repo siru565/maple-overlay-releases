@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.7",
-    "sha256":  "fda129231a147eb72447ae11b7b767d34759fd431e5e5ef60b49688a508e5a94",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.7/MapleOverlay.exe",
+    "version":  "0.1.8",
+    "sha256":  "23f7f64c9c418f260cba483aebd2adfacdab2dde4fc819a08a039b2517fa258e",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.8/MapleOverlay.exe",
     "notes":  [
-                  "경험치 쿠폰을 쓰면 오버레이에 남은 시간이 저절로 떠요. 오른쪽 위 쿠폰 버프의 숫자를 읽어요.",
-                  "쿠폰이 끝나기 30초 전에 알람이 울려요. 시간은 설정의 버프 타이머에서 바꿀 수 있어요."
+                  "설정의 버프 타이머 탭에 저장 버튼을 넣었어요.",
+                  "경험치 쿠폰 알람 시간을 바꿔도 돌고 있던 타이머가 그대로 이어져요."
               ]
 }
