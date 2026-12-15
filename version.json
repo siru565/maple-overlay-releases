@@ -1,11 +1,9 @@
 {
-    "version":  "0.1.4",
-    "sha256":  "e810604dd045f140f30da351a552d5ff717a846ef6c30b6ee30725df74d6707e",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.4/MapleOverlay.exe",
+    "version":  "0.1.5",
+    "sha256":  "ef18bfef2aac04a3d066192dbd443a85ce54ada70b7ebcee2d8b11016a077b4f",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.5/MapleOverlay.exe",
     "notes":  [
-                  "오버레이가 메이플 뒤에 가려져 안 보이던 문제를 고쳤어요.",
-                  "스킬 칸을 지정할 때 메이플 창만 찍어서 보여 줘요.",
-                  "메르세데스·쿨뚝 값이 저장을 누르지 않아도 바로 적용돼요.",
-                  "설정 창에서 저장 버튼이 잘려 안 보이던 문제를 고쳤어요."
+                  "야누스·파운틴은 스킬을 추가만 하면 퀵슬롯에서 칸을 자동으로 찾아요.",
+                  "쿨타임 숫자를 훨씬 잘 읽어서 스킬을 다시 썼을 때 타이머가 더 빨리 맞춰져요."
               ]
 }
