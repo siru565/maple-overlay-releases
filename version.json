@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.6",
-    "sha256":  "472811107848f2a97fce4df02fa3cb1ed42dfeb7f439ad1c2fe09798331c18c1",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.6/MapleOverlay.exe",
+    "version":  "0.1.7",
+    "sha256":  "fda129231a147eb72447ae11b7b767d34759fd431e5e5ef60b49688a508e5a94",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.7/MapleOverlay.exe",
     "notes":  [
-                  "메이플을 클릭하면 오버레이가 사라지던 문제를 고쳤어요.",
-                  "문제가 생겼을 때 알려 줄 수 있게 트레이에 진단 정보 복사를 넣었어요."
+                  "경험치 쿠폰을 쓰면 오버레이에 남은 시간이 저절로 떠요. 오른쪽 위 쿠폰 버프의 숫자를 읽어요.",
+                  "쿠폰이 끝나기 30초 전에 알람이 울려요. 시간은 설정의 버프 타이머에서 바꿀 수 있어요."
               ]
 }
