@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.0",
+    "sha256":  "ce8aa9e403b04ade07782b212baa2a93e6f36edb1542649672f99b52ae6dca38",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.0/MapleOverlay.exe",
+    "notes":  [
+                  "메이플 유틸 첫 시험 버전이에요.",
+                  "스킬 알람: 퀵슬롯의 쿨타임 숫자를 읽어 스킬이 끝나기 전에 알려 줘요.",
+                  "쿠폰·버프 타이머를 게임 위에 띄울 수 있어요.",
+                  "내 본캐·부캐의 보스 체크리스트와 이벤트 캘린더를 볼 수 있어요."
+              ]
+}
