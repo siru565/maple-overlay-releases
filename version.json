@@ -1,11 +1,10 @@
 {
-    "version":  "0.1.14",
-    "sha256":  "b15d02444a556ef2b7e074fe62fde8bc895386d9f1fbf58fc5edcdf7a19bc3ac",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.14/MapleOverlay.exe",
+    "version":  "0.1.15",
+    "sha256":  "1df516c18f7f91caa8d9767ccd423512878ae4d68a484e7bcd6a091f9f9b0a8a",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.15/MapleOverlay.exe",
     "notes":  [
-                  "캐릭터 조회에서 장비에 마우스를 올리면 게임처럼 자세한 정보가 떠요. 스타포스, 옵션 합계와 내역(기본, 추옵, 주문서, 스타포스), 잠재, 에디, 소울까지 보여 줘요.",
-                  "스킬과 링크 스킬에 마우스를 올리면 설명과 현재·다음 레벨 효과가 떠요.",
-                  "장비 카드가 내용만큼만 차지해서 더 촘촘하게 보여요.",
-                  "코디에 헤어와 성형 아이콘이 나와요. 피부는 마네킹 아이콘으로 보여 줘요."
+                  "캐릭터 조회에 히스토리 탭이 생겼어요. 지난 7일, 14일, 30일의 레벨, 경험치, 전투력과 하루 변화를 표로 보여 줘요.",
+                  "코디에 마우스를 올리면 라벨, 옵션, 기간, 컬러링프리즘, 믹스 염색이 떠요.",
+                  "작은 글씨에서 일부 한글이 뭉개져 보이던 것을 고쳤어요."
               ]
 }
