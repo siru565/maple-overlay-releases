@@ -1,8 +1,9 @@
 {
-    "version":  "0.1.20",
-    "sha256":  "5e71bbbb5ba1c165b287974d3b325f13de248972f5f308866810ae7ce3c75c8f",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.20/MapleOverlay.exe",
+    "version":  "0.1.21",
+    "sha256":  "9bbe772d36b2c3a647c22f86f5f1fe6873db84d25787df8ec20be0ffbf9bf870",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.21/MapleOverlay.exe",
     "notes":  [
-                  "패참 창을 열면 다음 패치가 나왔는지 바로 알려 줘요."
+                  "패참이 받기를 끝낸 뒤 멈춘 것처럼 보이던 문제를 고쳤어요. 이제 파일 검사, 새 파일 만들기, 바꿔 넣기를 차례로 보여 줘요.",
+                  "패참에서 메이플이 없는 폴더를 고르면 알려 주고, 원래 폴더를 그대로 둬요."
               ]
 }
