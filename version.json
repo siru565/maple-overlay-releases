@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.18",
-    "sha256":  "2672be393af10bcec876178580e28216f00d243ea60444c17545beb417be39d6",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.18/MapleOverlay.exe",
+    "version":  "0.1.19",
+    "sha256":  "bdaac4c0561b16635ba8b6c8a112c9736388668e555dfa4b5b4e1f0c2391a01d",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.19/MapleOverlay.exe",
     "notes":  [
-                  "패참이 메이플 설치 폴더를 스스로 찾아요. PC방처럼 다른 곳에 깔려 있어도 따로 고를 필요가 없어요."
+                  "도우미 창을 여닫는 키가 Ctrl+P로 바뀌었어요. 설정 → 앱 → 단축키에서 원하는 키로 바꿀 수 있어요."
               ]
 }
