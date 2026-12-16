@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.22",
-    "sha256":  "297034213826445f35dcbdfc6ef109b40efc47ec6f9b8df0fa635edec3ae56ad",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.22/MapleOverlay.exe",
+    "version":  "0.1.23",
+    "sha256":  "6ac7a9481a90342c5fbc1a3a9b9da46074ca8f707c65dec1821988aa6dc1f387",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.23/MapleOverlay.exe",
     "notes":  [
-                  "패참을 적용하는 동안 진행도를 보여 줘요. 파일 검사, 새 파일 만들기, 바꿔 넣기 세 단계를 막대와 퍼센트로 알려 줘요."
+                  "메이플을 켜지 않았는데도 오버레이가 화면에 뜨던 문제를 고쳤어요."
               ]
 }
