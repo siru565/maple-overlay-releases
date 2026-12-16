@@ -1,10 +1,10 @@
 {
-    "version":  "0.1.15",
-    "sha256":  "1df516c18f7f91caa8d9767ccd423512878ae4d68a484e7bcd6a091f9f9b0a8a",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.15/MapleOverlay.exe",
+    "version":  "0.1.16",
+    "sha256":  "0cde57612d80e238b273296454151c75c4f907d3fd95e3273c02f2ec302a352f",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.16/MapleOverlay.exe",
     "notes":  [
-                  "캐릭터 조회에 히스토리 탭이 생겼어요. 지난 7일, 14일, 30일의 레벨, 경험치, 전투력과 하루 변화를 표로 보여 줘요.",
-                  "코디에 마우스를 올리면 라벨, 옵션, 기간, 컬러링프리즘, 믹스 염색이 떠요.",
-                  "작은 글씨에서 일부 한글이 뭉개져 보이던 것을 고쳤어요."
+                  "처음 켜면 사용법 가이드가 떠요. API 키 받는 법부터 오버레이, 단축키까지 5장으로 알려 줘요.",
+                  "도우미 창 오른쪽 위 ? 버튼을 누르면 지금 보는 탭의 설명이 떠요. 가이드도 여기서 다시 볼 수 있어요.",
+                  "영상 버튼이 창에 가려 안 보이던 것을 고쳤어요. 이제 ? 옆의 ▶ 버튼이에요."
               ]
 }
