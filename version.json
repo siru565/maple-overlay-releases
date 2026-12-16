@@ -1,9 +1,8 @@
 {
-    "version":  "0.1.17",
-    "sha256":  "01372de290d9a816e25a4b7a02c9692754ad22aa4f47ccba017ff40b209c2d13",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.17/MapleOverlay.exe",
+    "version":  "0.1.18",
+    "sha256":  "2672be393af10bcec876178580e28216f00d243ea60444c17545beb417be39d6",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.18/MapleOverlay.exe",
     "notes":  [
-                  "패참 버튼이 생겼어요. 점검 중에 누르면 다음 패치가 나올 때까지 기다렸다가 받아서 적용해 줘요. 서버가 열리면 바로 들어갈 수 있어요.",
-                  "시작 가이드의 제목과 이름을 짧게 다듬었어요."
+                  "패참이 메이플 설치 폴더를 스스로 찾아요. PC방처럼 다른 곳에 깔려 있어도 따로 고를 필요가 없어요."
               ]
 }
