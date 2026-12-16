@@ -1,9 +1,8 @@
 {
-    "version":  "0.1.21",
-    "sha256":  "9bbe772d36b2c3a647c22f86f5f1fe6873db84d25787df8ec20be0ffbf9bf870",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.21/MapleOverlay.exe",
+    "version":  "0.1.22",
+    "sha256":  "297034213826445f35dcbdfc6ef109b40efc47ec6f9b8df0fa635edec3ae56ad",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.22/MapleOverlay.exe",
     "notes":  [
-                  "패참이 받기를 끝낸 뒤 멈춘 것처럼 보이던 문제를 고쳤어요. 이제 파일 검사, 새 파일 만들기, 바꿔 넣기를 차례로 보여 줘요.",
-                  "패참에서 메이플이 없는 폴더를 고르면 알려 주고, 원래 폴더를 그대로 둬요."
+                  "패참을 적용하는 동안 진행도를 보여 줘요. 파일 검사, 새 파일 만들기, 바꿔 넣기 세 단계를 막대와 퍼센트로 알려 줘요."
               ]
 }
