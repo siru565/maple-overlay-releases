@@ -1,8 +1,10 @@
 {
-    "version":  "0.1.27",
-    "sha256":  "3003cf426e16205e8b3ee2c508df380a6911cd4545f0e6d3d75f16dcf41f8f65",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.27/MapleOverlay.exe",
+    "version":  "0.1.28",
+    "sha256":  "80f5d47dd6657f20f7b29426c56923bbc443e0fcfd7d6e320f80f63bb8a64f8f",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.28/MapleOverlay.exe",
     "notes":  [
-                  "화면이 늘어나 보이는 PC에서 경쿠 남은 시간을 더 잘 읽어요."
+                  "에르다 파운틴을 야누스와 따로 추가할 수 있어요. (설정 → 스킬 알람, 칸 지정)",
+                  "영상 창의 작게 버튼(－)을 누르면 위의 바만 남고 영상은 숨겨져요. 소리는 계속 나요.",
+                  "설정 → 알람음에서 야누스, 파운틴, 경쿠 등 타이머마다 다른 알림음을 고를 수 있어요."
               ]
 }
