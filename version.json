@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.24",
-    "sha256":  "c45470ce25b0a02d338e0db080f425bf544de7bdcb49cac5fd98c0f0f6a73a09",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.24/MapleOverlay.exe",
+    "version":  "0.1.25",
+    "sha256":  "70f54361840e39bb079f10675973765e5056a06f7f489627af2e451e11e979f6",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.25/MapleOverlay.exe",
     "notes":  [
-                  "경쿠 타이머가 화면이 늘어나 보이는 PC(PC방 등)에서도 남은 시간을 읽어요. 처음엔 화면 크기를 찾느라 최대 3분쯤 걸려요.",
-                  "패참 창에서 아직 새 패치가 없으면 \u0027최신 버전이에요\u0027라고 알려줘요."
+                  "영상 창에 작게 버튼(－)을 넣었어요. 영상을 작은 창으로 줄여 두고 다른 일을 할 수 있어요.",
+                  "알람이 울린 타이머에 \u0027지금\u0027이 아니라 \u0027곧 끝나요\u0027라고 나와요."
               ]
 }
