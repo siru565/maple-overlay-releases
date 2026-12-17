@@ -1,9 +1,8 @@
 {
-    "version":  "0.1.25",
-    "sha256":  "70f54361840e39bb079f10675973765e5056a06f7f489627af2e451e11e979f6",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.25/MapleOverlay.exe",
+    "version":  "0.1.26",
+    "sha256":  "e0adbc30da98ab73f52f07b0943084892c1b125d72b78dbe813c4bf6664c6206",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.26/MapleOverlay.exe",
     "notes":  [
-                  "영상 창에 작게 버튼(－)을 넣었어요. 영상을 작은 창으로 줄여 두고 다른 일을 할 수 있어요.",
-                  "알람이 울린 타이머에 \u0027지금\u0027이 아니라 \u0027곧 끝나요\u0027라고 나와요."
+                  "알람이 울린 타이머의 빨간 표시는 5초만 보이고, 그 뒤에는 남은 시간이나 \u0027끝\u0027만 나와요."
               ]
 }
