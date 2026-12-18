@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.38",
-    "sha256":  "d73f94dc4bd458a7beddc8570cad8be6e9a380c76c6c2edfe57ebd30203a83ab",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.38/MapleOverlay.exe",
+    "version":  "0.1.39",
+    "sha256":  "4470d5cf3963b5eaef03f310ce92bcd69844f97f72709a0701dbe52cf3da302e",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.39/MapleOverlay.exe",
     "notes":  [
-                  "야누스 쿨타임 숫자를 못 읽어 타이머가 시작되지 않던 문제를 고쳤어요."
+                  "야누스 타이머가 파운틴처럼 스킬을 쓴 순간 바로 시작해요. 더 빠르고 시간도 정확해요."
               ]
 }
