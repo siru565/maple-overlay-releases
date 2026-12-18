@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.37",
-    "sha256":  "3ee539ad9bd3f3a8aa30e5dae13ef45f8a3626ffb7368341901271e14354cde7",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.37/MapleOverlay.exe",
+    "version":  "0.1.38",
+    "sha256":  "d73f94dc4bd458a7beddc8570cad8be6e9a380c76c6c2edfe57ebd30203a83ab",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.38/MapleOverlay.exe",
     "notes":  [
-                  "유틸을 켜자마자 야누스 타이머가 2분으로 시작하던 문제를 고쳤어요."
+                  "야누스 쿨타임 숫자를 못 읽어 타이머가 시작되지 않던 문제를 고쳤어요."
               ]
 }
