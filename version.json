@@ -1,10 +1,8 @@
 {
-    "version":  "0.1.32",
-    "sha256":  "bb47d7b28686d2a0d7d6f1491b2eac1d055db0754f07a8bfdff561046a980104",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.32/MapleOverlay.exe",
+    "version":  "0.1.33",
+    "sha256":  "6dab89b94b045e63fba93b18d317c32eeed646f21e68db9c6e75f1f9773ebb9c",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.33/MapleOverlay.exe",
     "notes":  [
-                  "미니맵 창이 생겼어요. 트레이 메뉴나 설정 → 오버레이에서 열고, \u0027영역 고르기\u0027로 미니맵 부분을 고르면 작은 창에 따로 떠요. 메이플 창이 다른 창에 가려져도 보여요.",
-                  "메이플 창이 모니터 밖으로 나가 스킬 칸이 안 보이면 오버레이에 \u0027화면 밖이라 못 읽어요\u0027라고 알려 줘요.",
-                  "\u0027오버레이 쓰기\u0027를 \u0027오버레이 사용\u0027으로 이름을 바꿨어요."
+                  "미니맵 창 아래에 오버레이 타이머가 글자로 떠요. 미니맵 창의 \u0027타이머\u0027 버튼으로 켜고 끌 수 있어요."
               ]
 }
