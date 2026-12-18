@@ -1,9 +1,8 @@
 {
-    "version":  "0.1.36",
-    "sha256":  "ad67c4b87af1636ceb8a023484a1fd595f47b13efd73d7ec09a13f68b8265876",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.36/MapleOverlay.exe",
+    "version":  "0.1.37",
+    "sha256":  "3ee539ad9bd3f3a8aa30e5dae13ef45f8a3626ffb7368341901271e14354cde7",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.37/MapleOverlay.exe",
     "notes":  [
-                  "야누스 타이머가 갑자기 다른 시간으로 튀거나 인식을 못 하던 문제를 고쳤어요.",
-                  "디스플레이 배율을 쓰는 PC에서도 메이플 화면을 제대로 읽어요."
+                  "유틸을 켜자마자 야누스 타이머가 2분으로 시작하던 문제를 고쳤어요."
               ]
 }
