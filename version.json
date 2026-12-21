@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.39",
-    "sha256":  "4470d5cf3963b5eaef03f310ce92bcd69844f97f72709a0701dbe52cf3da302e",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.39/MapleOverlay.exe",
+    "version":  "0.1.40",
+    "sha256":  "c9ef22e3edd4e82c18499c1e88b08c1429c8ba6aa5f2af61dd657610ce0ff482",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.40/MapleOverlay.exe",
     "notes":  [
-                  "야누스 타이머가 파운틴처럼 스킬을 쓴 순간 바로 시작해요. 더 빠르고 시간도 정확해요."
+                  "에르다 파운틴 타이머를 다시 60초로 되돌렸어요."
               ]
 }
