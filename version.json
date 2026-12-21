@@ -1,10 +1,9 @@
 {
-    "version":  "0.1.41",
-    "sha256":  "815e602156c2934556646859cb66de97bd4f2293a2ffa87d6390213287da0648",
-    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.41/MapleOverlay.exe",
+    "version":  "0.1.42",
+    "sha256":  "e0b0375104e51c25dd2df50af9080afb537e60b89eea67a8fcfa0d5c8674d801",
+    "url":  "https://github.com/siru565/maple-overlay-releases/releases/download/v0.1.42/MapleOverlay.exe",
     "notes":  [
-                  "영상 창에 \u0027고정\u0027 버튼이 생겼어요. 켜면 늘 맨 앞에 뜨고, 끄면 다른 창처럼 뒤로 갈 수 있어요.",
-                  "메이플 도우미 창을 작게 줄이면 화면이 잘리지 않고 비율에 맞게 같이 작아져요.",
-                  "영상·미니맵 창을 좁히면 위쪽 버튼들이 잘리지 않고 같이 작아져요."
+                  "시루 런처에 구글로 로그인해 두면, 넥슨 API 키를 포함한 유틸 설정이 다른 PC에서도 그대로 따라와요.",
+                  "창 위치와 메이플 설치 폴더는 PC마다 따로 기억해요."
               ]
 }
